@@ -1,0 +1,21 @@
+from gpiozero import MotionSensor, LED, Buzzer
+
+pir = MotionSensor(17)
+
+led = LED(22)
+
+buzzer = Buzzer(18)
+
+while True:
+
+    if pir.motion_detected:
+
+        led.on()
+
+        buzzer.on()
+
+    else:
+
+        led.off()
+
+        buzzer.off()
